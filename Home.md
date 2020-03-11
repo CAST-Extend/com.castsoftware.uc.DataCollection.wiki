@@ -5,7 +5,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 # Table of content
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
-- [CAST AIP versions compatibility](#AIPcompatibility)
+- [AIP Console compatibility](#AIPcompatibility)
 - [Supported DBMS servers](#SupportedDBMS)
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)  
@@ -24,11 +24,11 @@ The Validation Extension executes page displays the results for the application 
 
 <a name="situation"></a>
 ##  In what situation should you install this extension?
-This extension should be used for an application which will be re-scanned through CAST AIP.  
+This extension should be used for an application which will be onboarded/re-scanned through AIP Console.
 
 
 <a name="AIPcompatibility"></a>
-## CAST AIP compatibility
+## AIP Console compatibility
 
 This extension is tested on 8.3.x
 
@@ -59,14 +59,17 @@ The extension will work after snapshot level (after all analyzers).
 
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
-The output will be shown in "Execute" tab of CMS in "Reports and Logs" section with  a link to open the report directly along with the path information.
+The output will be shown in AIP Console -> Details Page under reports section or "Execute" tab of CMS in "Reports and Logs" section with a link to open the report directly along with the path information.
 
 <a name="expect"></a>
 ## What results can you expect?
 
 This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook.<br/>
 **Focus of this Extension is:**
-* Some Queries which help on FP to Class Ratio and  fetching the run times
+The output Excel consists of Summary report for below indicators and the detail reports for few checks:
+* FP to Class Ratio: Provides the ratio between Function Points and Classes which are part of transactions. This check is just for information purpose and is not meant for any decision making.
+* RunTime: Provides the total runtime (Analysis and Snapshot). This check is just for information purpose and is not meant for any decision making.
+
 
 <a name="Bat"></a>
 ## How to use Bat File
@@ -90,5 +93,6 @@ Points to check before using bat tool.
 ##  Release Notes
 #### Version 1.0.0
 - Initial publication
-
+#### Version 1.0.1
+Fixed the reports and checks issue
 
