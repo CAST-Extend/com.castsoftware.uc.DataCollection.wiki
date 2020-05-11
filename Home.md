@@ -95,4 +95,6 @@ Points to check before using bat tool.
 - Initial publication
 #### Version 1.0.1
 Fixed the reports and checks issue
+### Version 1.0.2
+- Modified the checks and added the functionality to disable mail in batch file
 
